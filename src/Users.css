@@ -1,0 +1,53 @@
+/* Container for all users */
+#main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  background: #f9f9f9;
+}
+
+/* Each user card */
+.user-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* User name styling */
+.user-card h1 {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* User info */
+.user-card h2 {
+  color: #666;
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+/* For better readability */
+.user-card h1:first-child {
+  color: #007bff;
+}
+
+/* Optional responsive adjustment */
+@media (max-width: 600px) {
+  #main {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+  .user-card {
+    padding: 15px;
+  }
+}

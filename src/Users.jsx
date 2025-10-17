@@ -1,6 +1,8 @@
 
 import React, { useEffect, useState } from 'react'
 
+import "./Users.css"
+
 
 function Users(){
     var [data,setData] = useState([])
